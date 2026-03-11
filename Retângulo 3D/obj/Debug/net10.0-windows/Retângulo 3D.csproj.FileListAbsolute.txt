@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\bin\Debug\net10.0-windows\Retângulo 3D.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\bin\Debug\net10.0-windows\Retângulo 3D.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\bin\Debug\net10.0-windows\Retângulo 3D.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\bin\Debug\net10.0-windows\Retângulo 3D.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\bin\Debug\net10.0-windows\Retângulo 3D.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\obj\Debug\net10.0-windows\Retângulo 3D.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\obj\Debug\net10.0-windows\Retângulo 3D.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\obj\Debug\net10.0-windows\Retângulo 3D.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\obj\Debug\net10.0-windows\Retângulo 3D.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\obj\Debug\net10.0-windows\Retângulo 3D.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\obj\Debug\net10.0-windows\refint\Retângulo 3D.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\obj\Debug\net10.0-windows\Retângulo 3D.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\obj\Debug\net10.0-windows\Retângulo 3D.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Retângulo 3D\obj\Debug\net10.0-windows\ref\Retângulo 3D.dll
